@@ -1,0 +1,5 @@
+This file was created directly on GitHub.
+
+I will retrieve this commit using git fetch.
+
+Git fetch should not automatically modify my local working directory.
