@@ -11,3 +11,7 @@ A simple Python project for practicing Git and GitHub.
 ## Run
 
 python app.py
+
+## Git Pull Practice
+
+This repository is used to practice synchronizing remote and local commits.
