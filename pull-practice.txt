@@ -1,0 +1,3 @@
+Practicing Git Pull using upstream tracking.
+
+The local main branch tracks origin/main.
